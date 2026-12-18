@@ -1,0 +1,28 @@
+{
+ "code": 0,
+ "mesg": "",
+ "data": {
+  "id": 21210,
+  "fileName": "1772612385380_AC05W_C035_S09_V2_V206_ota_release_2603021600.ufw",
+  "fileSize": 2990368,
+  "fileUrl": "https://test-oss.iot-solution.net/firmwareVersion/1772612385380_AC05W_C035_S09_V2_V206_ota_release_2603021600.ufw",
+  "version": "2.0.6",
+  "enableGrayscalePublish": 0,
+  "publishRate": 100,
+  "enableOtaWhiteList": 0,
+  "otaWhiteList": "",
+  "fileName2": "",
+  "fileUrl2": "",
+  "version2": "",
+  "info2": "",
+  "info": "固件包",
+  "published": 0,
+  "flag": 0,
+  "createTime": 1772612386000,
+  "updateTime": "2026-03-04 16:19:46",
+  "createdBy": "liumin",
+  "updateBy": null,
+  "updateDesc": ""
+ },
+ "rid": "0B-eZK"
+}

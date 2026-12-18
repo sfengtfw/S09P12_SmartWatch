@@ -1,0 +1,22 @@
+{
+ "code": 0,
+ "mesg": "",
+ "data": [
+  {
+   "id": 18114,
+   "firmwareVersion": "2.0.4",
+   "type": -1,
+   "version": "0.0.2",
+   "fileName": "1772612478717_S09_V2_ui_pack__v002_20260130_163405.bin",
+   "fileSize": 11781119,
+   "valid": "Y",
+   "fileUrl": "https://test-oss.iot-solution.net/extraPackVersion/1772612478717_S09_V2_ui_pack__v002_20260130_163405.bin",
+   "info": "UI",
+   "createTime": 1772612486000,
+   "updateTime": "2026-03-04 16:21:26",
+   "createdBy": "liumin",
+   "updateBy": null
+  }
+ ],
+ "rid": "RctxCE"
+}

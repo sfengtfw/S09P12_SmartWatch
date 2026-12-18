@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+WatchFaceStudio/bin/
+WatchFaceStudio/obj/
+selftest_out/
+oem_make/
+AM*.bin
+AGENTS.md
+
